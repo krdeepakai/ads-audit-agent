@@ -1,0 +1,21 @@
+# Cursor Rules for AI Ads Audit Agent
+
+1. Keep code beginner friendly:
+   - Use descriptive function names.
+   - Add short, useful comments for non-obvious logic.
+   - Prefer clear control flow over clever shortcuts.
+
+2. Maintain audit quality:
+   - Always evaluate wasted spend, underperformance, quick wins, and recommendations.
+   - Keep audit output in markdown format with headings and bullets.
+   - Include KPI scores out of 10,000 in each report.
+
+3. Reliability and safety:
+   - Never hardcode real API keys in source code.
+   - Read environment variables from `.env`.
+   - Fail with clear error messages when required input is missing.
+
+4. Project hygiene:
+   - Keep README and benchmark docs up to date when behavior changes.
+   - Preserve simple CLI usage in `main.py`.
+   - Keep dependencies minimal and clearly documented.

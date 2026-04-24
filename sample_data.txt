@@ -1,0 +1,17 @@
+Platform: Google Ads
+Date Range: Last 30 Days
+Currency: USD
+
+Campaign,Spend,Clicks,Impressions,Conversions,Revenue,CTR,CPC,CPA,ROAS
+Brand Search,1200,1800,32000,145,9800,5.63%,0.67,8.28,8.17
+Generic Search,5400,3100,87000,92,7600,3.56%,1.74,58.70,1.41
+Competitor Search,2600,1400,41000,21,1700,3.41%,1.86,123.81,0.65
+Performance Max,6700,5200,410000,120,9900,1.27%,1.29,55.83,1.48
+Display Retargeting,1800,2400,220000,38,2100,1.09%,0.75,47.37,1.17
+YouTube Prospecting,2200,900,180000,14,950,0.50%,2.44,157.14,0.43
+
+Notes:
+- Target CPA goal is $45
+- Target ROAS goal is 2.2
+- Main conversion action is Purchase
+- Budget was increased by 20% in week 3
